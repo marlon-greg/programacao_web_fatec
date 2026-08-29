@@ -1,0 +1,29 @@
+{
+  "name": "prog-web-fatec-ads",
+  "version": "1.0.0",
+  "description": "Programação Web — FATEC Indaiatuba ADS 4º Semestre",
+  "author": "Prof. Marlon Palata Fanger Rodrigues",
+  "license": "MIT",
+  "scripts": {
+    "modulo-01": "npx tsx src/modulo-01-http-basico/index.ts",
+    "modulo-02": "npx tsx src/modulo-02-express/index.ts",
+    "modulo-03": "npx tsx src/modulo-03-mvc/index.ts",
+    "modulo-04": "npx tsx src/modulo-04-json-rest/index.ts",
+    "modulo-05": "npx tsx src/modulo-05-auth/index.ts",
+    "modulo-06": "npx tsx src/modulo-06-mysql/index.ts"
+  },
+  "devDependencies": {
+    "@types/bcrypt": "^5.0.2",
+    "@types/express": "^4.17.21",
+    "@types/express-session": "^1.18.0",
+    "@types/node": "^22.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.5.0"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "express": "^4.19.0",
+    "express-session": "^1.18.0",
+    "mysql2": "^3.10.0"
+  }
+}
